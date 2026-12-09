@@ -8,6 +8,6 @@
 
 ## macOS
 
-Version 0.5.1 includes VST3 and AU for Apple Silicon and Intel. Unzip the download, open the DMG, and run `Install Rebbit.pkg`. The installer is unsigned and not notarized. [macOS builds](https://github.com/bezdess/Rebbit_Audio_Plugin_MAC/actions/workflows/rebbit-macos.yml)
+Version 0.5.1 includes VST3 and AU for Apple Silicon and Intel. Unzip the download, open the DMG, and run `Install Rebbit.pkg`. The installer is unsigned and not notarized. [Download Rebbit for macOS](https://github.com/bezdess/Rebbit_Audio_Plugin_MAC/actions/runs/48336673968/artifacts/16303765681)
 
 Rebbit keeps the original ReduxReplica VST3 ID for project compatibility. Keep one copy in your DAW's plug-in scan paths.
